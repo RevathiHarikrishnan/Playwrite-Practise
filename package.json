@@ -1,0 +1,21 @@
+{
+  "name": "playwrite-practise",
+  "version": "1.0.0",
+  "description": "Playwrite automation learning",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RevathiHarikrishnan/Playwrite-Practise.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RevathiHarikrishnan/Playwrite-Practise/issues"
+  },
+  "homepage": "https://github.com/RevathiHarikrishnan/Playwrite-Practise#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12"
+  }
+}
